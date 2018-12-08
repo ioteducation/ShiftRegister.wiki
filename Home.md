@@ -1,4 +1,4 @@
-The Shift Register library lets you control your SN74HC595N and easily send binaries commands without worrying with the conversion.
+The Shift Register library lets you control your SN74HC595N and easily send binaries commands to switch port status without worrying with the conversion.
 
 
 
