@@ -1,4 +1,4 @@
-The following example shows how to use ShiftRegister library to switch SN74HC595N's port status. This is a simple example about how to setup and use our library to switch port's status. It's important that the pins are connected correctly. 
+The following example shows how to use ShiftRegister library to get SN74HC595N's port status. This is a simple example about how to setup and use our library, it's important that the pins are connected correctly. 
 
 
 ```cpp
