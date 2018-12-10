@@ -15,17 +15,17 @@ The following example shows how to use ShiftRegister library to switch SN74HC595
 const static int bits = 8;
 ShiftRegister sr(dataPin, latchPin, clockPin, bits);
 
-bool state = false;
 int port=0;
 
 void setup() {
   Serial.begin(BAUD_RATE);
+  bool state = FALSE;
 }
 
 void loop() {
   state = !state;
   Serial.println(state);
-  sr.setPinState(port, (state==true) ? HIGH : LOW);
+  sr.setPinState(port, (state==TRUE) ? HIGH : LOW);
   delay(10000);
 }
 ```
