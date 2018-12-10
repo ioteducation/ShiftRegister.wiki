@@ -15,8 +15,7 @@ The following example shows how to use ShiftRegister library to switch SN74HC595
 const static int bits = 8;
 ShiftRegister sr(dataPin, latchPin, clockPin, bits);
 
-bool state = FALSE;
-string pin_state = "OFF";
+bool state = false;
 int port=0;
 
 void setup() {
@@ -25,9 +24,8 @@ void setup() {
 
 void loop() {
   state = !state;
-  sr.setPinState(port, (state==TRUE) ? HIGH : LOW);
-  pin_state = sr.getPinState(port);
-  Serial.println(pin_state);
+  Serial.println(state);
+  sr.setPinState(port, (state==true) ? HIGH : LOW);
   delay(10000);
 }
 ```
